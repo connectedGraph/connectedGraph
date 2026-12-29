@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T11:42:02Z",
+  "updated_at": "2026-12-29T11:11:27Z",
   "totals": {
     "year": 2321,
-    "current_streak": 2,
+    "current_streak": 0,
     "longest_streak": 28
   },
   "profile": {
@@ -1506,6 +1506,10 @@
     },
     {
       "date": "2026-12-28",
+      "count": 0
+    },
+    {
+      "date": "2026-12-29",
       "count": 0
     }
   ]
